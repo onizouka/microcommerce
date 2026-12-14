@@ -1,0 +1,15 @@
+meta {
+  name: Lister les produits
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/orders
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+

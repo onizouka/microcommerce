@@ -1,0 +1,18 @@
+meta {
+  name: Vérifier le stock initial
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/discovery/{{productId}}
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body: eq 0
+}
+
+

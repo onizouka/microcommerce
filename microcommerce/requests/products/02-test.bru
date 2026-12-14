@@ -1,0 +1,18 @@
+meta {
+  name: GET /products
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/products
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+assert {
+  res.status: eq 200
+  res.body: isArray
+}

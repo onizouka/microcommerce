@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "microcommerce",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

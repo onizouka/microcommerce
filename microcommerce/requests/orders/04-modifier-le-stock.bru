@@ -1,0 +1,17 @@
+meta {
+  name: Modifier le stock
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{baseUrl}}/discovery/{{productId}}?newQuantity=5
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+}
+
+
